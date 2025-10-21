@@ -1,0 +1,9 @@
+# 管理员用户名配置文件
+# 在此文件中添加管理员用户名，每行一个用户名
+# 例如：
+# admin
+# superuser
+
+admin
+YlikoNeko
+MCatMeow
